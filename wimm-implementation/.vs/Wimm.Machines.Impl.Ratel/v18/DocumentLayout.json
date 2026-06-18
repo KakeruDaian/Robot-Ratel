@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kekok\\source\\repos\\Robot-Ratel\\wimm-implementation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Wimm.Machines.Impl.Ratel\\Wimm.Machines.Impl.Ratel.csproj|c:\\users\\kekok\\source\\repos\\robot-ratel\\wimm-implementation\\wimm.machines.impl.ratel\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Wimm.Machines.Impl.Ratel\\Wimm.Machines.Impl.Ratel.csproj|solutionrelative:wimm.machines.impl.ratel\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Wimm.Machines.Impl.Ratel\\Wimm.Machines.Impl.Ratel.csproj|c:\\users\\kekok\\source\\repos\\robot-ratel\\wimm-implementation\\wimm.machines.impl.ratel\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|Wimm.Machines.Impl.Ratel\\Wimm.Machines.Impl.Ratel.csproj|solutionrelative:wimm.machines.impl.ratel\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\kekok\\source\\repos\\Robot-Ratel\\wimm-implementation\\Wimm.Machines.Impl.Ratel\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Wimm.Machines.Impl.Ratel\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\kekok\\source\\repos\\Robot-Ratel\\wimm-implementation\\Wimm.Machines.Impl.Ratel\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "Wimm.Machines.Impl.Ratel\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T09:08:17.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\kekok\\source\\repos\\Robot-Ratel\\wimm-implementation\\Wimm.Machines.Impl.Ratel\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "Wimm.Machines.Impl.Ratel\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\kekok\\source\\repos\\Robot-Ratel\\wimm-implementation\\Wimm.Machines.Impl.Ratel\\AssemblyInfo.cs",
+              "RelativeToolTip": "Wimm.Machines.Impl.Ratel\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T06:27:06.614Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
