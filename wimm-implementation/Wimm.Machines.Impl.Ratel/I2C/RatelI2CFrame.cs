@@ -16,8 +16,12 @@ namespace Wimm.Machines.Impl.Ratel.I2C
         /// <summary>送信データのバイト数</summary>
         public const int DataLength = 20;
 
-        /// <summary>使用するTPIP4ボードの番号</summary>
-        public const int TpipBoardNumber = 0;
+        /// <summary>
+        /// Send_I2Cdata の第1引数(ボード番号)。
+        /// 動作実績のあるRRC(レスコン)側の手書きI2C送信が -1 を渡しているため、それに合わせる。
+        /// (以前は 0 だったが実機が無反応だった。RRC: TPJT_Send_I2Cdata(-1, buf, 0x55, 20))
+        /// </summary>
+        public const int TpipBoardNumber = -1;
 
         /// <summary>送信データバッファ</summary>
         public byte[] Data { get; } = new byte[DataLength];
